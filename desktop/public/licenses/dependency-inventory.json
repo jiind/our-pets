@@ -1,9 +1,9 @@
 {
   "inputs": {
-    "cargo": "b6d008b389f744f0226f23cfa6447cbe983487573dd98846d31e0943fdab2a01",
-    "npm": "dcaa0fa935e052f4684356520cf9b2d2df79c9daf104e9a9343a71b1cb2a905a",
-    "go.mod": "babec04a57108da76b80481ee034e2e3cc69ba7888fe93f04c29512699249165",
-    "go.sum": "446fc30f7e3ee5f4cce9cc387ce7ebe7187bfc20706303eacb2345cf780909a5"
+    "cargo": "b3417de8d8528715bcfa53812c979967894b1f3a4225605ff1a481f5a5a707ee",
+    "npm": "1a34239759676e779dde71d465031ac31745e8bf54161f3d420c87ed8fc8d97e",
+    "go.mod": "7ed8eaa9d2b575b4b002ab9cb62c073db22a159c6d2d56b11170afbe9bc5e9f7",
+    "go.sum": "31c0b6565c7c30faaba1d409f91e1195589441760213833c31694d5954b9d178"
   },
   "packages": [
     {
@@ -569,10 +569,10 @@
     {
       "ecosystem": "cargo",
       "name": "cookie",
-      "version": "0.18.2",
+      "version": "0.18.3",
       "license": "MIT OR Apache-2.0",
-      "source": "https://static.crates.io/crates/cookie/cookie-0.18.2.crate",
-      "checksum": "1a373e3602691c3cdea496d2f0ee5935151e6168fe87739483c463db1b2f2f87"
+      "source": "https://static.crates.io/crates/cookie/cookie-0.18.3.crate",
+      "checksum": "d55f2d6c30eeec7d5c6f98bd4395d4abb1895629eab97ee6522d340623615f8a"
     },
     {
       "ecosystem": "cargo",
@@ -3409,34 +3409,34 @@
     {
       "ecosystem": "cargo",
       "name": "tauri",
-      "version": "2.12.5",
+      "version": "2.12.7",
       "license": "Apache-2.0 OR MIT",
-      "source": "https://static.crates.io/crates/tauri/tauri-2.12.5.crate",
-      "checksum": "5fb0244332cfb9cee7e2a568bf5da29a36ed8fdbd717f6f47a66b6b7b358c072"
+      "source": "https://static.crates.io/crates/tauri/tauri-2.12.7.crate",
+      "checksum": "30fbfbb9dc9a2697b0e96d909ddc295fb18d2d82a58ed542ab8d9eba2edbe6da"
     },
     {
       "ecosystem": "cargo",
       "name": "tauri-build",
-      "version": "2.7.4",
+      "version": "2.7.6",
       "license": "Apache-2.0 OR MIT",
-      "source": "https://static.crates.io/crates/tauri-build/tauri-build-2.7.4.crate",
-      "checksum": "adddb0e648752aaac5da9c3c3c6a68e1e87cab55e3b757b18a9441ef8c3ac614"
+      "source": "https://static.crates.io/crates/tauri-build/tauri-build-2.7.6.crate",
+      "checksum": "73d80784e874fa117b9b00a6680cf2f9b8a51bbd14406bea980cf8f328b00646"
     },
     {
       "ecosystem": "cargo",
       "name": "tauri-codegen",
-      "version": "2.7.4",
+      "version": "2.7.6",
       "license": "Apache-2.0 OR MIT",
-      "source": "https://static.crates.io/crates/tauri-codegen/tauri-codegen-2.7.4.crate",
-      "checksum": "fb37631cf71dab5e8ab55e1bdd701e18a52653d90b78e71d0e5598b1e0a61316"
+      "source": "https://static.crates.io/crates/tauri-codegen/tauri-codegen-2.7.6.crate",
+      "checksum": "c5dc6caab4da5646f57648f39b794bae118f0dd4a4305eeb8c892966171f4852"
     },
     {
       "ecosystem": "cargo",
       "name": "tauri-macros",
-      "version": "2.7.4",
+      "version": "2.7.6",
       "license": "Apache-2.0 OR MIT",
-      "source": "https://static.crates.io/crates/tauri-macros/tauri-macros-2.7.4.crate",
-      "checksum": "0cc38db58854c10fb5f91a887ed8bf82d3239bb92b5d8db86eda09e96d9963d1"
+      "source": "https://static.crates.io/crates/tauri-macros/tauri-macros-2.7.6.crate",
+      "checksum": "2831c5da8603a96b1efc0b650c2cb6decc69b6cda257d815fe70c7f5be53818e"
     },
     {
       "ecosystem": "cargo",
@@ -3473,26 +3473,26 @@
     {
       "ecosystem": "cargo",
       "name": "tauri-runtime",
-      "version": "2.12.2",
+      "version": "2.12.4",
       "license": "Apache-2.0 OR MIT",
-      "source": "https://static.crates.io/crates/tauri-runtime/tauri-runtime-2.12.2.crate",
-      "checksum": "7c55766d99cea69055904d1735b93c2049302b2e09effd462120deb5581d78e9"
+      "source": "https://static.crates.io/crates/tauri-runtime/tauri-runtime-2.12.4.crate",
+      "checksum": "60c2b14bd5265b63993cdc34ad526fb836e0fd0cf64a4634a895db0784844d5e"
     },
     {
       "ecosystem": "cargo",
       "name": "tauri-runtime-wry",
-      "version": "2.12.3",
+      "version": "2.12.5",
       "license": "Apache-2.0 OR MIT",
-      "source": "https://static.crates.io/crates/tauri-runtime-wry/tauri-runtime-wry-2.12.3.crate",
-      "checksum": "e1aa9d8b7a120f879f44fdc1053f7b7dbf416bf0bbc6a72b714dec46b782b52f"
+      "source": "https://static.crates.io/crates/tauri-runtime-wry/tauri-runtime-wry-2.12.5.crate",
+      "checksum": "b8c14a025255cc9816d401635035075b09b6cc9973b7b8fd7b8fcb8753f30f92"
     },
     {
       "ecosystem": "cargo",
       "name": "tauri-utils",
-      "version": "2.10.2",
+      "version": "2.10.4",
       "license": "Apache-2.0 OR MIT",
-      "source": "https://static.crates.io/crates/tauri-utils/tauri-utils-2.10.2.crate",
-      "checksum": "362ab21cd4cc713f2a02b1a9b5688198b1541cfb6907c4281e9190e0f0ef4aa3"
+      "source": "https://static.crates.io/crates/tauri-utils/tauri-utils-2.10.4.crate",
+      "checksum": "28d1d33d4453c5df0bf1672dbc7ada69d8ed74f56a4316d964a4aa73d4ecd3ad"
     },
     {
       "ecosystem": "cargo",
@@ -3881,10 +3881,10 @@
     {
       "ecosystem": "cargo",
       "name": "uuid",
-      "version": "1.29.1",
+      "version": "1.29.3",
       "license": "Apache-2.0 OR MIT",
-      "source": "https://static.crates.io/crates/uuid/uuid-1.29.1.crate",
-      "checksum": "4a06f08a856b009bc7bbaf7d3e79808595d032dd19074c0c2ef26e49e03e6bdc"
+      "source": "https://static.crates.io/crates/uuid/uuid-1.29.3.crate",
+      "checksum": "3c14b15dffa2f4bd712103e857140aa04a4f2ff6e955c77d7eb8e53ee02a3b64"
     },
     {
       "ecosystem": "cargo",
@@ -4817,10 +4817,10 @@
     {
       "ecosystem": "go",
       "name": "modernc.org/sqlite",
-      "version": "v1.62.0",
+      "version": "v1.63.0",
       "license": "See original texts",
-      "source": "https://proxy.golang.org/modernc.org/sqlite/@v/v1.62.0.zip",
-      "checksum": "h1:gMaCjSM1qpl+iOjiWhR1LYP3zqrYDI+5GYLGt6veP2g="
+      "source": "https://proxy.golang.org/modernc.org/sqlite/@v/v1.63.0.zip",
+      "checksum": "h1:ClxazqRFNfr7XPHTVLbyzTVz2PjWPz+BfJNu2e8JDMs="
     },
     {
       "ecosystem": "go",
@@ -4841,10 +4841,10 @@
     {
       "ecosystem": "npm",
       "name": "@tauri-apps/api",
-      "version": "2.12.4",
+      "version": "2.12.5",
       "license": "Apache-2.0 OR MIT",
-      "source": "https://registry.npmjs.org/@tauri-apps/api/-/api-2.12.4.tgz",
-      "checksum": "sha512-pVmfis+4zT8H0Qhp3xPZx9Ju7kpzvA6rr/PSJPyuwfvucTQ8sVt61NYU9KMkK703UFlYadFmjKA4HhybOtN0gg=="
+      "source": "https://registry.npmjs.org/@tauri-apps/api/-/api-2.12.5.tgz",
+      "checksum": "sha512-G9QIMt5fzED+aS4QhVK3w1HWLKpLIwH/MnpCr9z1ugGEHnS2ORmqrLkc0uALOjRK4qXJy+4Yiw8LDl/KicC1Hg=="
     },
     {
       "ecosystem": "npm",
@@ -4856,7 +4856,7 @@
     }
   ],
   "files": {
-    "dependencies.txt": "0e7a24a30332fe3d201467b2776fc17e1721019190796e87226e898fb16d9442",
+    "dependencies.txt": "50cc0731db4ce48a00b598980ecca7c4afd1394ee20e753dc9cdebc8d2f7bde4",
     "sources/cssparser-0.37.0.crate": "8c9cdaae01d5ed7882b04d795e7f752f46ff52d2fa3b50a20d28c464510bba98",
     "sources/cssparser-0.38.0.crate": "11119743ad110e8c1bdccd930d7f5c30c99e5fc76a7b63ec9807e84eef0c5f59",
     "sources/cssparser-macros-0.7.1.crate": "d045de693cb712d0b22c6a64be5b953f67b3ce00ab5ad3dd5d8b441886ab8e1a",
@@ -4865,6 +4865,6 @@
     "sources/selectors-0.38.0.crate": "8adfa1c298912827b8a28b223b3b874357397ae706e6190acd9bf28cee99114d",
     "sources/selectors-0.41.0.crate": "8322aebea94a6cc288ff884e8a49bdbceef60206c400c6c46d22e62fc4fd91a6",
     "sources/github.com-hashicorp-golang-lru-v2-v2.0.7.zip": "2eb92ff13970bccd460efae14255bfc03bb51474da0137e477a60f95561acc30",
-    "sources/modernc.org-sqlite-v1.62.0.zip": "6cbc7a2a7713bac4ca9c02acea551ea20d07f0d7b6062ef448b086622889e3a4"
+    "sources/modernc.org-sqlite-v1.63.0.zip": "b94554cfb561da5f52102028c8589d5e75483cd0deaa75ee2195a119b825d412"
   }
 }

@@ -71,7 +71,7 @@ pub struct Decision {
 
 // 계정·설정은 되돌릴 수 없는 지문으로만 비교하고 인증정보를 저장하지 않는다.
 pub fn fingerprint(value: &str) -> String {
-    format!("{:x}", Sha256::digest(value.as_bytes()))
+    hex::encode(Sha256::digest(value.as_bytes()))
 }
 
 // 공급자 설정과 관측 대상을 동일한 기준으로 구분한다.

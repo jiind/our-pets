@@ -271,8 +271,8 @@ pub fn normalize(source: &Source, payload: &Value) -> Result<Option<Notification
         .map(str::to_string)
         .unwrap_or_else(|| {
             format!(
-                "fallback:{:x}",
-                Sha256::digest(format!("{team_id}\0{event}"))
+                "fallback:{}",
+                hex::encode(Sha256::digest(format!("{team_id}\0{event}")))
             )
         });
     let occurred_at = event["event_ts"]

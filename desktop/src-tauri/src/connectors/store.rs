@@ -256,10 +256,7 @@ impl Store {
                 local: true,
                 notification,
             };
-            let key = format!(
-                "{:x}",
-                Sha256::digest(event.notification.event_id.as_bytes())
-            );
+            let key = hex::encode(Sha256::digest(event.notification.event_id.as_bytes()));
             let seen = tx.execute("INSERT OR IGNORE INTO local_event_keys(source_id,event_key,created_at) VALUES(?,?,?)",params![source_id,key,now]).map_err(storage_error)?;
             if seen > 0 && event.notification.occurred_at >= self.started_at {
                 added.push(event);

@@ -166,7 +166,7 @@ impl Engine {
                 {
                     return Err("Socket Mode용 xapp- 앱 토큰을 입력하세요".into());
                 }
-                let hash = format!("{:x}", Sha256::digest(token.as_bytes()));
+                let hash = hex::encode(Sha256::digest(token.as_bytes()));
                 if self.store.duplicate_secret(&id, &hash)? {
                     return Err(
                         "같은 Slack 앱 토큰의 연결이 이미 있습니다. 기존 연결을 수정하세요".into(),

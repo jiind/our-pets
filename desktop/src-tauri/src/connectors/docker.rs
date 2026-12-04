@@ -149,8 +149,8 @@ pub fn normalize(
 
     // 2. 안정적인 중복 키를 만들고 알림에 필요한 속성만 복사한다.
     let key = format!(
-        "docker:{:x}",
-        Sha256::digest(format!("{id}\0{action}\0{nano}"))
+        "docker:{}",
+        hex::encode(Sha256::digest(format!("{id}\0{action}\0{nano}")))
     );
     let mut data = BTreeMap::from([
         ("containerId".into(), id.clone()),
