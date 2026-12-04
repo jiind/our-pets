@@ -761,10 +761,11 @@ fn local_store_reopen_ack_and_delete() {
 async fn personal_secrets_and_lifecycle_do_not_reach_configuration() {
     let (directory, engine, secrets, _) = fixture();
     let source = slack_source(&engine);
-    let hash = format!("{:x}", Sha256::digest(b"xapp-test-secret"));
+    // 이전 버전이 저장한 토큰 지문으로도 중복 연결을 막는지 확인한다.
+    let hash = "111bd5636fecc8305a893c0a0f5b54dd8d9afc2e780a095033374131d2c8c471";
     engine
         .store
-        .save(&source.id, &source.name, &source.config, Some(&hash))
+        .save(&source.id, &source.name, &source.config, Some(hash))
         .unwrap();
     secrets.set(&source.id, "xapp-test-secret").unwrap();
     let error = engine
@@ -841,7 +842,7 @@ async fn secret_delete_failure_leaves_disabled_source_for_retry() {
         channels: vec!["C123".into()],
         event_types: vec!["message".into()],
     };
-    let fingerprint = format!("{:x}", Sha256::digest(b"xapp-private-test-secret"));
+    let fingerprint = hex::encode(Sha256::digest(b"xapp-private-test-secret"));
     engine
         .store
         .save("retry-source", "삭제 재시도", &config, Some(&fingerprint))

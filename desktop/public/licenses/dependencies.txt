@@ -13470,9 +13470,9 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 
-=== cargo: cookie 0.18.2 ===
+=== cargo: cookie 0.18.3 ===
 License expression: MIT OR Apache-2.0
-Source: https://static.crates.io/crates/cookie/cookie-0.18.2.crate
+Source: https://static.crates.io/crates/cookie/cookie-0.18.3.crate
 
 --- LICENSE-APACHE ---
                               Apache License
@@ -72851,9 +72851,9 @@ Software.
 
 
 
-=== cargo: tauri 2.12.5 ===
+=== cargo: tauri 2.12.7 ===
 License expression: Apache-2.0 OR MIT
-Source: https://static.crates.io/crates/tauri/tauri-2.12.5.crate
+Source: https://static.crates.io/crates/tauri/tauri-2.12.7.crate
 
 --- LICENSE-APACHE-2.0 ---
 
@@ -73059,9 +73059,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-=== cargo: tauri-build 2.7.4 ===
+=== cargo: tauri-build 2.7.6 ===
 License expression: Apache-2.0 OR MIT
-Source: https://static.crates.io/crates/tauri-build/tauri-build-2.7.4.crate
+Source: https://static.crates.io/crates/tauri-build/tauri-build-2.7.6.crate
 
 --- LICENSE-APACHE-2.0 ---
 
@@ -73267,9 +73267,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-=== cargo: tauri-codegen 2.7.4 ===
+=== cargo: tauri-codegen 2.7.6 ===
 License expression: Apache-2.0 OR MIT
-Source: https://static.crates.io/crates/tauri-codegen/tauri-codegen-2.7.4.crate
+Source: https://static.crates.io/crates/tauri-codegen/tauri-codegen-2.7.6.crate
 
 --- LICENSE-APACHE-2.0 ---
 
@@ -73475,9 +73475,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-=== cargo: tauri-macros 2.7.4 ===
+=== cargo: tauri-macros 2.7.6 ===
 License expression: Apache-2.0 OR MIT
-Source: https://static.crates.io/crates/tauri-macros/tauri-macros-2.7.4.crate
+Source: https://static.crates.io/crates/tauri-macros/tauri-macros-2.7.6.crate
 
 --- LICENSE-APACHE-2.0 ---
 
@@ -74575,9 +74575,9 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-=== cargo: tauri-runtime 2.12.2 ===
+=== cargo: tauri-runtime 2.12.4 ===
 License expression: Apache-2.0 OR MIT
-Source: https://static.crates.io/crates/tauri-runtime/tauri-runtime-2.12.2.crate
+Source: https://static.crates.io/crates/tauri-runtime/tauri-runtime-2.12.4.crate
 
 --- LICENSE-APACHE-2.0 ---
 
@@ -74783,9 +74783,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-=== cargo: tauri-runtime-wry 2.12.3 ===
+=== cargo: tauri-runtime-wry 2.12.5 ===
 License expression: Apache-2.0 OR MIT
-Source: https://static.crates.io/crates/tauri-runtime-wry/tauri-runtime-wry-2.12.3.crate
+Source: https://static.crates.io/crates/tauri-runtime-wry/tauri-runtime-wry-2.12.5.crate
 
 --- LICENSE-APACHE-2.0 ---
 
@@ -74991,9 +74991,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-=== cargo: tauri-utils 2.10.2 ===
+=== cargo: tauri-utils 2.10.4 ===
 License expression: Apache-2.0 OR MIT
-Source: https://static.crates.io/crates/tauri-utils/tauri-utils-2.10.2.crate
+Source: https://static.crates.io/crates/tauri-utils/tauri-utils-2.10.4.crate
 
 --- LICENSE-APACHE-2.0 ---
 
@@ -82859,9 +82859,9 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 
-=== cargo: uuid 1.29.1 ===
+=== cargo: uuid 1.29.3 ===
 License expression: Apache-2.0 OR MIT
-Source: https://static.crates.io/crates/uuid/uuid-1.29.1.crate
+Source: https://static.crates.io/crates/uuid/uuid-1.29.3.crate
 
 --- LICENSE-APACHE ---
                               Apache License
@@ -100956,8 +100956,8 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-=== go: modernc.org/sqlite v1.62.0 ===
-Source: https://proxy.golang.org/modernc.org/sqlite/@v/v1.62.0.zip
+=== go: modernc.org/sqlite v1.63.0 ===
+Source: https://proxy.golang.org/modernc.org/sqlite/@v/v1.63.0.zip
 
 --- AUTHORS ---
 # This file lists authors for copyright purposes.  This file is distinct from
@@ -100985,6 +100985,7 @@ Jan Mercl <0xjnml@gmail.com>
 Josh Bleecher Snyder <josharian@gmail.com>
 Josh Klein <josh.klein@outlook.com>
 Logan Snow <logansnow@protonmail.com>
+Michael Haddon <michael@politepixels.io>
 Michael Hoffmann <mhoffm@posteo.de>
 Michael Rykov <mrykov@gmail.com>
 Morgan Bazalgette <morgan@howl.moe>
@@ -102780,7 +102781,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-=== npm: @tauri-apps/api 2.12.4 ===
+=== npm: @tauri-apps/api 2.12.5 ===
 License: Apache-2.0 OR MIT
 
 --- LICENSE-APACHE-2.0 ---
@@ -102985,29 +102986,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-
---- LICENSE.spdx ---
-SPDXVersion: SPDX-2.1
-DataLicense: CC0-1.0
-PackageName: tauri
-DataFormat: SPDXRef-1
-PackageSupplier: Organization: The Tauri Programme in the Commons Conservancy
-PackageHomePage: https://tauri.app
-PackageLicenseDeclared: Apache-2.0
-PackageLicenseDeclared: MIT
-PackageCopyrightText: 2019-2025, The Tauri Programme in the Commons Conservancy
-PackageSummary: <text>Tauri is a rust project that enables developers to make secure
-and small desktop applications using a web frontend.
-                </text>
-PackageComment: <text>The package includes the following libraries; see
-Relationship information.
-                </text>
-Created: 2019-05-20T09:00:00Z
-PackageDownloadLocation: git://github.com/tauri-apps/tauri
-PackageDownloadLocation: git+https://github.com/tauri-apps/tauri.git
-PackageDownloadLocation: git+ssh://github.com/tauri-apps/tauri.git
-Creator: Person: Daniel Thompson-Yvetot
 
 
 === npm: gsap 3.15.1 ===

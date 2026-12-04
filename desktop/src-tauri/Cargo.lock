@@ -3015,6 +3015,7 @@ dependencies = [
  "futures-util",
  "gdkx11",
  "gtk",
+ "hex",
  "keyring",
  "reqwest",
  "rusqlite",
