@@ -20,7 +20,7 @@ LAN account deletion does not revoke provider credentials or delete OS-user-wide
 
 `desktop/public/licenses/dependency-inventory.json` records locked Rust/Go packages and npm runtime packages, original expressions, source URLs, checksums and distributed notice/source hashes. The inventory includes build- and target-only packages, so inclusion does not claim that every package is linked on every OS. `dependencies.txt` preserves original license/copyright/author notices, including vendored subcomponent notices. Missing crate notices are recovered from the exact upstream source commit, with provenance in `scripts/license-overrides/provenance.json`. Canonical MPL text supplements crates whose source headers reference MPL without packaging its full text.
 
-For multi-license components, use an applicable permissive alternative where offered; retain the original notices. Mandatory MPL code retains MPL and its corresponding original source archives are shipped in `licenses/sources/`. This does not relicense it as Apache. The GLib Rust wrapper uses the existing documented MIT security backport; the native C libraries are separate components.
+For multi-license components, use an applicable permissive alternative where offered; retain the original notices. Mandatory MPL code retains MPL and its corresponding original source archives are shipped in `licenses/sources/`. This does not relicense it as Apache. The GLib Rust wrapper includes the upstream iterator fix and uses the MIT license; the native C libraries are separate components.
 
 After dependency changes:
 

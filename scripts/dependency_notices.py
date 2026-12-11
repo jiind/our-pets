@@ -74,7 +74,7 @@ def generate(cargo_metadata: Path | None, go_metadata: Path | None) -> None:
     override_root = ROOT / 'scripts/license-overrides'
     overrides = json.loads((override_root / 'provenance.json').read_text(encoding='utf-8'))
     packages = []
-    parts = ['Third-party dependency licenses\n\nThis inventory includes locked Rust/Go dependencies (including build and target-specific dependencies) and npm runtime dependencies. Inclusion is not a claim that every package is linked into every OS binary. Original terms apply. Source URLs and checksums identify exact unmodified upstream sources. The GLib Rust wrapper is patched as documented in THIRD_PARTY_NOTICES.md.\n']
+    parts = ['Third-party dependency licenses\n\nThis inventory includes locked Rust/Go dependencies (including build and target-specific dependencies) and npm runtime dependencies. Inclusion is not a claim that every package is linked into every OS binary. Original terms apply. Source URLs and checksums identify exact unmodified upstream sources. The GLib Rust wrapper includes the upstream iterator fix documented in THIRD_PARTY_NOTICES.md.\n']
     source_archives = []
     for package in sorted(cargo['packages'], key=lambda p: (p['name'], p['version'])):
         if package['name'] == 'our-pets-desktop':
@@ -85,7 +85,7 @@ def generate(cargo_metadata: Path | None, go_metadata: Path | None) -> None:
         directory = Path(package['manifest_path']).parent
         texts = [(str(p.relative_to(directory)), p.read_bytes()) for p in license_files(directory)]
         if expression == 'MPL-2.0' and not any(b'Mozilla Public License' in raw for _, raw in texts):
-            canonical = next(Path(p['manifest_path']).parent for p in cargo['packages'] if p['name'] == 'cssparser' and p['version'] == '0.37.0') / 'LICENSE'
+            canonical = next(Path(p['manifest_path']).parent for p in cargo['packages'] if p['name'] == 'cssparser' and p['license'] == 'MPL-2.0') / 'LICENSE'
             texts.append(('MPL-2.0 canonical license referenced by source headers', canonical.read_bytes()))
         if not texts:
             for item in overrides.get(name + '@' + version, []):

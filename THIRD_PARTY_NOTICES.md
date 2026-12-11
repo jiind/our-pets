@@ -50,13 +50,13 @@ File paths, source commits, and SHA-256 values are recorded in `desktop/src/asse
 
 - `x11rb` and `x11rb-protocol` 0.13.2: https://github.com/psychon/x11rb — MIT OR Apache-2.0; MIT notice included.
 - `gethostname` 1.1.0: https://codeberg.org/swsnr/gethostname.rs — Apache-2.0; original text included.
-- `gdkx11` 0.18.2: https://github.com/gtk-rs/gtk3-rs — MIT; used for GTK 3 X11 user-input timestamps, with its notice included.
+- `gdkx11` 0.19.0: https://github.com/gtk-rs/gtk3-rs — MIT; used for GTK 3 X11 user-input timestamps, with its notice included.
 
 Button events are processed in memory for menu dismissal and drag release. Keyboard and pointer-motion events are not collected or stored. Without X11 RECORD, pointer-state polling is used and can miss very short clicks.
 
-## GLib security backport
+## GLib iterator fix
 
-The desktop includes `glib 0.18.5` from gtk-rs under MIT, with the official `VariantStrIter` output-pointer safety correction backported from gtk-rs-core PR #1343. The full original source, license, copyright and provenance manifest are retained in `desktop/src-tauri/vendor/glib-0.18.5`. Original license and copyright texts are distributed as `desktop/public/licenses/glib-MIT.txt` and `glib-COPYRIGHT.txt`. See [security maintenance](SECURITY.md) for patch verification and removal conditions.
+The desktop includes `glib 0.22.11` from gtk-rs under MIT with the upstream `VariantStrIter` fix. The dependency inventory records the crates.io source and checksum. The distribution includes the original license and copyright texts as `glib-MIT.txt` and `glib-COPYRIGHT.txt`. See [security maintenance](SECURITY.md).
 
 ## Distribution
 
