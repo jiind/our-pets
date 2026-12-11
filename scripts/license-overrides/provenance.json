@@ -13,10 +13,10 @@
       "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
     }
   ],
-  "bollard-stubs@1.53.1-rc.29.3.1": [
+  "bollard-stubs@1.57.0-rc.29.10.0": [
     {
-      "file": "bollard-stubs-1.53.1-rc.29.3.1-LICENSE",
-      "url": "https://raw.githubusercontent.com/fussybeaver/bollard/2094713a48ea9fded7189cef4283f1cbd8ef944a/LICENSE",
+      "file": "bollard-stubs-1.57.0-rc.29.10.0-LICENSE",
+      "url": "https://raw.githubusercontent.com/fussybeaver/bollard/18aaad086e1ff2cd1c4c8d748ac3d1fff17746b6/LICENSE",
       "sha256": "9231b34da0d3ca12b3122afbdcb91637a5bc91c3195fa74c871b8fe73c821e0e"
     }
   ],
@@ -69,10 +69,10 @@
       "sha256": "1d85bd754b04ceec93e98e890edd1fa3c6a22e81bcb32135806beeccefa51cd1"
     }
   ],
-  "libappindicator-sys@0.9.0": [
+  "libappindicator-sys@0.10.0": [
     {
-      "file": "libappindicator-sys-0.9.0-LICENSE-MIT",
-      "url": "https://raw.githubusercontent.com/tauri-apps/libappindicator-rs/eafd1e3682a1247f595410266091e9684021cb6f/LICENSE-MIT",
+      "file": "libappindicator-sys-0.10.0-LICENSE-MIT",
+      "url": "https://raw.githubusercontent.com/tauri-apps/libappindicator-rs/d9cfa26a20f9f1f91869d0253acd7d5adeda9999/LICENSE-MIT",
       "sha256": "eb227437252b2a7a9c1fc342c93ade1f3d7ce38cc6dd754f613db07d53ceff0b"
     }
   ],
@@ -268,15 +268,15 @@
       "sha256": "0dcf41516e608bbcb6cdc5229feb7b86fe4a643b85e7df251133c93408fdac73"
     }
   ],
-  "tauri-plugin@2.7.2": [
+  "tauri-plugin@2.8.0": [
     {
-      "file": "tauri-plugin-2.7.2-LICENSE-MIT",
-      "url": "https://raw.githubusercontent.com/tauri-apps/tauri/59b63ab500da9859f12d8888c3298bc29bba0b92/LICENSE-MIT",
+      "file": "tauri-plugin-2.8.0-LICENSE-MIT",
+      "url": "https://raw.githubusercontent.com/tauri-apps/tauri/9379ff12ec0d87b969bb3e845acc5e34f19f5b31/LICENSE-MIT",
       "sha256": "9dd42ea92cff2ede5cd477cbfcce051b2d0115c0ac7f368ee88cb545055dff1d"
     },
     {
-      "file": "tauri-plugin-2.7.2-LICENSE-APACHE-2.0",
-      "url": "https://raw.githubusercontent.com/tauri-apps/tauri/59b63ab500da9859f12d8888c3298bc29bba0b92/LICENSE-APACHE-2.0",
+      "file": "tauri-plugin-2.8.0-LICENSE-APACHE-2.0",
+      "url": "https://raw.githubusercontent.com/tauri-apps/tauri/9379ff12ec0d87b969bb3e845acc5e34f19f5b31/LICENSE-APACHE-2.0",
       "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
     }
   ]

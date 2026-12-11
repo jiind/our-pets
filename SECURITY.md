@@ -2,11 +2,11 @@
 
 The current beta is maintained against the latest main and release. Long-term security support for older versions is not provided.
 
-## GLib iterator security backport
+## GLib iterator security fix
 
-The Linux GTK 3 stack uses a vendored `glib 0.18.5` with the official fix for [GHSA-wrw7-89jp-8q8g / RUSTSEC-2024-0429](https://rustsec.org/advisories/RUSTSEC-2024-0429.html). The vulnerable implementation passed an immutable output pointer to a mutating C function, causing undefined behavior and optimized-build crashes. Our snapshot backports the [upstream two-line correction](https://github.com/gtk-rs/gtk-rs-core/commit/05dff0ee696f9bcd8617cd48c4b812d046d440cb) and retains the GTK 3-compatible API.
+The Linux GTK 3 stack uses the crates.io release of `glib 0.22`, which includes the upstream fix for [GHSA-wrw7-89jp-8q8g / RUSTSEC-2024-0429](https://rustsec.org/advisories/RUSTSEC-2024-0429.html). The fix first shipped in `glib 0.20.0`.
 
-Cargo overrides this package throughout the desktop dependency graph. CI verifies the source hashes, exact backport, lockfile origin and license notices, and executes all affected iterator methods through actual GLib FFI in a release build. See the [patch provenance and maintenance instructions](desktop/src-tauri/vendor/glib-0.18.5/PATCH.md). Version-only scanners can still identify the original version number; the local source and optimized regression results establish the applied fix. The unpatched registry release must not re-enter the graph. Replace the snapshot when the complete GTK dependency graph supports an upstream patched release.
+CI verifies that the lockfile resolves a single patched crates.io release and runs the iterator regression tests against native GLib in an optimized Linux build.
 
 ## Private reporting
 
