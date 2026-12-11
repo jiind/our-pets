@@ -7931,9 +7931,9 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 
-=== cargo: bollard 0.21.1 ===
+=== cargo: bollard 0.22.0 ===
 License expression: Apache-2.0
-Source: https://static.crates.io/crates/bollard/bollard-0.21.1.crate
+Source: https://static.crates.io/crates/bollard/bollard-0.22.0.crate
 
 --- LICENSE ---
                                  Apache License
@@ -8163,11 +8163,11 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
 
-=== cargo: bollard-stubs 1.53.1-rc.29.3.1 ===
+=== cargo: bollard-stubs 1.57.0-rc.29.10.0 ===
 License expression: Apache-2.0
-Source: https://static.crates.io/crates/bollard-stubs/bollard-stubs-1.53.1-rc.29.3.1.crate
+Source: https://static.crates.io/crates/bollard-stubs/bollard-stubs-1.57.0-rc.29.10.0.crate
 
---- https://raw.githubusercontent.com/fussybeaver/bollard/2094713a48ea9fded7189cef4283f1cbd8ef944a/LICENSE ---
+--- https://raw.githubusercontent.com/fussybeaver/bollard/18aaad086e1ff2cd1c4c8d748ac3d1fff17746b6/LICENSE ---
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -59865,9 +59865,9 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 
-=== cargo: rustls 0.23.46 ===
+=== cargo: rustls 0.23.48 ===
 License expression: Apache-2.0 OR ISC OR MIT
-Source: https://static.crates.io/crates/rustls/rustls-0.23.46.crate
+Source: https://static.crates.io/crates/rustls/rustls-0.23.48.crate
 
 --- LICENSE-APACHE ---
                               Apache License
@@ -67433,9 +67433,9 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 
-=== cargo: sha2 0.11.1 ===
+=== cargo: sha2 0.11.3 ===
 License expression: MIT OR Apache-2.0
-Source: https://static.crates.io/crates/sha2/sha2-0.11.1.crate
+Source: https://static.crates.io/crates/sha2/sha2-0.11.3.crate
 
 --- LICENSE-APACHE ---
                               Apache License

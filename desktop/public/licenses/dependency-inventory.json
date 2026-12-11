@@ -1,6 +1,6 @@
 {
   "inputs": {
-    "cargo": "b3417de8d8528715bcfa53812c979967894b1f3a4225605ff1a481f5a5a707ee",
+    "cargo": "518ba8ca7b4f930e5c27722d257fcfc98a5090cddc67a5e27cff04a2febac72b",
     "npm": "1a34239759676e779dde71d465031ac31745e8bf54161f3d420c87ed8fc8d97e",
     "go.mod": "7ed8eaa9d2b575b4b002ab9cb62c073db22a159c6d2d56b11170afbe9bc5e9f7",
     "go.sum": "31c0b6565c7c30faaba1d409f91e1195589441760213833c31694d5954b9d178"
@@ -313,18 +313,18 @@
     {
       "ecosystem": "cargo",
       "name": "bollard",
-      "version": "0.21.1",
+      "version": "0.22.0",
       "license": "Apache-2.0",
-      "source": "https://static.crates.io/crates/bollard/bollard-0.21.1.crate",
-      "checksum": "dbe8358268799ebb3e4df23cb9d47f4c72bbc4f5247e2fa6a1bf7b6c0baea220"
+      "source": "https://static.crates.io/crates/bollard/bollard-0.22.0.crate",
+      "checksum": "15e55379e4474f36e3dae9b8521923f1ccdb14c54c473d373d8232bff36b4e55"
     },
     {
       "ecosystem": "cargo",
       "name": "bollard-stubs",
-      "version": "1.53.1-rc.29.3.1",
+      "version": "1.57.0-rc.29.10.0",
       "license": "Apache-2.0",
-      "source": "https://static.crates.io/crates/bollard-stubs/bollard-stubs-1.53.1-rc.29.3.1.crate",
-      "checksum": "ce412eb6f7096743011dc3cb5c674caeb24ced61d8c498fe07cf7998a4fea889"
+      "source": "https://static.crates.io/crates/bollard-stubs/bollard-stubs-1.57.0-rc.29.10.0.crate",
+      "checksum": "4edd6528266409ad65492caf727ef923b58159296bbae0d95907a978d418b102"
     },
     {
       "ecosystem": "cargo",
@@ -2833,10 +2833,10 @@
     {
       "ecosystem": "cargo",
       "name": "rustls",
-      "version": "0.23.46",
+      "version": "0.23.48",
       "license": "Apache-2.0 OR ISC OR MIT",
-      "source": "https://static.crates.io/crates/rustls/rustls-0.23.46.crate",
-      "checksum": "48e13bd8c0e9365c43cfa5c9e8f9ad49d3c8444926c9aac819e0e4dc503c8fdf"
+      "source": "https://static.crates.io/crates/rustls/rustls-0.23.48.crate",
+      "checksum": "86c8de8f13bac4bb046743409c751e2343621c0293a805c143ede57c5c95c3f8"
     },
     {
       "ecosystem": "cargo",
@@ -3145,10 +3145,10 @@
     {
       "ecosystem": "cargo",
       "name": "sha2",
-      "version": "0.11.1",
+      "version": "0.11.3",
       "license": "MIT OR Apache-2.0",
-      "source": "https://static.crates.io/crates/sha2/sha2-0.11.1.crate",
-      "checksum": "47d7069beb7d6ac7b9acd1039986e73443f24234f41074da099d6f994ac9ad19"
+      "source": "https://static.crates.io/crates/sha2/sha2-0.11.3.crate",
+      "checksum": "820083d430c52864bf834423fc988cbcf61685d6f9d22a765a64e3f6cfe3521c"
     },
     {
       "ecosystem": "cargo",
@@ -4856,7 +4856,7 @@
     }
   ],
   "files": {
-    "dependencies.txt": "50cc0731db4ce48a00b598980ecca7c4afd1394ee20e753dc9cdebc8d2f7bde4",
+    "dependencies.txt": "8ac7f9e9e9b60669122233b899d79152b2873b9c3646a266279b67b7bc10efce",
     "sources/cssparser-0.37.0.crate": "8c9cdaae01d5ed7882b04d795e7f752f46ff52d2fa3b50a20d28c464510bba98",
     "sources/cssparser-0.38.0.crate": "11119743ad110e8c1bdccd930d7f5c30c99e5fc76a7b63ec9807e84eef0c5f59",
     "sources/cssparser-macros-0.7.1.crate": "d045de693cb712d0b22c6a64be5b953f67b3ce00ab5ad3dd5d8b441886ab8e1a",
