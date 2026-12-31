@@ -48,7 +48,7 @@ File paths, source commits, and SHA-256 values are recorded in `desktop/src/asse
 
 ## Linux X11 input observation
 
-- `x11rb` and `x11rb-protocol` 0.13.2: https://github.com/psychon/x11rb — MIT OR Apache-2.0; MIT notice included.
+- `x11rb` and `x11rb-protocol` 0.14.0: https://github.com/psychon/x11rb — MIT OR Apache-2.0. MIT notice included.
 - `gethostname` 1.1.0: https://codeberg.org/swsnr/gethostname.rs — Apache-2.0; original text included.
 - `gdkx11` 0.19.0: https://github.com/gtk-rs/gtk3-rs — MIT; used for GTK 3 X11 user-input timestamps, with its notice included.
 
