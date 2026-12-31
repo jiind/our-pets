@@ -1,9 +1,9 @@
 {
   "inputs": {
-    "cargo": "c73409ad5c368ab6504a88a85e1e86d612727e64b91a9e37ec84c2cbc358acec",
+    "cargo": "84cd3adf61316544eb12ce25fdd8ac2142d611738cf3f163a8d8821f5b0006e3",
     "npm": "e8bc48887cdede5271238e82b373a916ac476c98a530bebf014219ff2f4b651f",
-    "go.mod": "3134d19932584b782d848cc7fda62977327425d7db73e8fb9fdddeef50434a5e",
-    "go.sum": "157f2be8d62a8b87e016dcaf0a5f059208c8ee9ecf913a4f7ff4e43099dde5de"
+    "go.mod": "814b8f8d160f7336cf62f3ce779c41dec2d5e52cf5890e679fefd0936d6f8a7b",
+    "go.sum": "f45daec4a49497f24a1236c979328fddda5216caf4d988ee91dd7d644e66cf41"
   },
   "packages": [
     {
@@ -2825,10 +2825,10 @@
     {
       "ecosystem": "cargo",
       "name": "serde",
-      "version": "1.0.229",
+      "version": "1.0.230",
       "license": "MIT OR Apache-2.0",
-      "source": "https://static.crates.io/crates/serde/serde-1.0.229.crate",
-      "checksum": "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba"
+      "source": "https://static.crates.io/crates/serde/serde-1.0.230.crate",
+      "checksum": "8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9"
     },
     {
       "ecosystem": "cargo",
@@ -2841,18 +2841,18 @@
     {
       "ecosystem": "cargo",
       "name": "serde_core",
-      "version": "1.0.229",
+      "version": "1.0.230",
       "license": "MIT OR Apache-2.0",
-      "source": "https://static.crates.io/crates/serde_core/serde_core-1.0.229.crate",
-      "checksum": "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48"
+      "source": "https://static.crates.io/crates/serde_core/serde_core-1.0.230.crate",
+      "checksum": "10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28"
     },
     {
       "ecosystem": "cargo",
       "name": "serde_derive",
-      "version": "1.0.229",
+      "version": "1.0.230",
       "license": "MIT OR Apache-2.0",
-      "source": "https://static.crates.io/crates/serde_derive/serde_derive-1.0.229.crate",
-      "checksum": "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348"
+      "source": "https://static.crates.io/crates/serde_derive/serde_derive-1.0.230.crate",
+      "checksum": "b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e"
     },
     {
       "ecosystem": "cargo",
@@ -2865,10 +2865,10 @@
     {
       "ecosystem": "cargo",
       "name": "serde_json",
-      "version": "1.0.154",
+      "version": "1.0.157",
       "license": "MIT OR Apache-2.0",
-      "source": "https://static.crates.io/crates/serde_json/serde_json-1.0.154.crate",
-      "checksum": "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6"
+      "source": "https://static.crates.io/crates/serde_json/serde_json-1.0.157.crate",
+      "checksum": "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
     },
     {
       "ecosystem": "cargo",
@@ -4209,18 +4209,18 @@
     {
       "ecosystem": "cargo",
       "name": "x11rb",
-      "version": "0.13.2",
+      "version": "0.14.0",
       "license": "MIT OR Apache-2.0",
-      "source": "https://static.crates.io/crates/x11rb/x11rb-0.13.2.crate",
-      "checksum": "9993aa5be5a26815fe2c3eacfc1fde061fc1a1f094bf1ad2a18bf9c495dd7414"
+      "source": "https://static.crates.io/crates/x11rb/x11rb-0.14.0.crate",
+      "checksum": "5a8885a854a8bfdf87a301e53e41b17c5f8f33639903131338b997b1eb614f44"
     },
     {
       "ecosystem": "cargo",
       "name": "x11rb-protocol",
-      "version": "0.13.2",
+      "version": "0.14.0",
       "license": "MIT OR Apache-2.0",
-      "source": "https://static.crates.io/crates/x11rb-protocol/x11rb-protocol-0.13.2.crate",
-      "checksum": "ea6fc2961e4ef194dcbfe56bb845534d0dc8098940c7e5c012a258bfec6701bd"
+      "source": "https://static.crates.io/crates/x11rb-protocol/x11rb-protocol-0.14.0.crate",
+      "checksum": "acf4d1bc32aa46eec18caa634ec3cf4c05bfa151f12b93b510b15190f69a1ca8"
     },
     {
       "ecosystem": "cargo",
@@ -4369,10 +4369,10 @@
     {
       "ecosystem": "go",
       "name": "github.com/coder/websocket",
-      "version": "v1.8.15",
+      "version": "v1.8.17",
       "license": "See original texts",
-      "source": "https://proxy.golang.org/github.com/coder/websocket/@v/v1.8.15.zip",
-      "checksum": "h1:6B2JPeOGlpff2Uz6vOEH1Vzpi0iUz20A+lPVhPHtNUA="
+      "source": "https://proxy.golang.org/github.com/coder/websocket/@v/v1.8.17.zip",
+      "checksum": "h1:nA5x7JVYEZI8GU0EG97skw9fhLA7pmsODOSM8En1JdU="
     },
     {
       "ecosystem": "go",
@@ -4592,7 +4592,7 @@
     }
   ],
   "files": {
-    "dependencies.txt": "a62bd2516a031ff2fe36b734a445ac39458948581fcfc900ccf59741312f20aa",
+    "dependencies.txt": "c26a9606bd1c2afd88c57f92014a7d2cf19e9dd261d0e1c2b30721f196250271",
     "sources/cssparser-0.38.0.crate": "11119743ad110e8c1bdccd930d7f5c30c99e5fc76a7b63ec9807e84eef0c5f59",
     "sources/cssparser-macros-0.7.1.crate": "d045de693cb712d0b22c6a64be5b953f67b3ce00ab5ad3dd5d8b441886ab8e1a",
     "sources/dtoa-short-0.3.5.crate": "cd1511a7b6a56299bd043a9c167a6d2bfb37bf84a6dfceaba651168adfb43c87",

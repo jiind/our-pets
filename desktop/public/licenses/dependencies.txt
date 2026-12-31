@@ -59405,9 +59405,9 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 
-=== cargo: serde 1.0.229 ===
+=== cargo: serde 1.0.230 ===
 License expression: MIT OR Apache-2.0
-Source: https://static.crates.io/crates/serde/serde-1.0.229.crate
+Source: https://static.crates.io/crates/serde/serde-1.0.230.crate
 
 --- LICENSE-APACHE ---
                               Apache License
@@ -59823,9 +59823,9 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 
-=== cargo: serde_core 1.0.229 ===
+=== cargo: serde_core 1.0.230 ===
 License expression: MIT OR Apache-2.0
-Source: https://static.crates.io/crates/serde_core/serde_core-1.0.229.crate
+Source: https://static.crates.io/crates/serde_core/serde_core-1.0.230.crate
 
 --- LICENSE-APACHE ---
                               Apache License
@@ -60032,9 +60032,9 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 
-=== cargo: serde_derive 1.0.229 ===
+=== cargo: serde_derive 1.0.230 ===
 License expression: MIT OR Apache-2.0
-Source: https://static.crates.io/crates/serde_derive/serde_derive-1.0.229.crate
+Source: https://static.crates.io/crates/serde_derive/serde_derive-1.0.230.crate
 
 --- LICENSE-APACHE ---
                               Apache License
@@ -60450,9 +60450,9 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 
-=== cargo: serde_json 1.0.154 ===
+=== cargo: serde_json 1.0.157 ===
 License expression: MIT OR Apache-2.0
-Source: https://static.crates.io/crates/serde_json/serde_json-1.0.154.crate
+Source: https://static.crates.io/crates/serde_json/serde_json-1.0.157.crate
 
 --- LICENSE-APACHE ---
                               Apache License
@@ -90419,9 +90419,9 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 
-=== cargo: x11rb 0.13.2 ===
+=== cargo: x11rb 0.14.0 ===
 License expression: MIT OR Apache-2.0
-Source: https://static.crates.io/crates/x11rb/x11rb-0.13.2.crate
+Source: https://static.crates.io/crates/x11rb/x11rb-0.14.0.crate
 
 --- LICENSE-APACHE ---
 
@@ -90656,9 +90656,9 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 
-=== cargo: x11rb-protocol 0.13.2 ===
+=== cargo: x11rb-protocol 0.14.0 ===
 License expression: MIT OR Apache-2.0
-Source: https://static.crates.io/crates/x11rb-protocol/x11rb-protocol-0.13.2.crate
+Source: https://static.crates.io/crates/x11rb-protocol/x11rb-protocol-0.14.0.crate
 
 --- LICENSE-APACHE ---
 
@@ -92015,8 +92015,8 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 
-=== go: github.com/coder/websocket v1.8.15 ===
-Source: https://proxy.golang.org/github.com/coder/websocket/@v/v1.8.15.zip
+=== go: github.com/coder/websocket v1.8.17 ===
+Source: https://proxy.golang.org/github.com/coder/websocket/@v/v1.8.17.zip
 
 --- LICENSE.txt ---
 Copyright (c) 2025 Coder
